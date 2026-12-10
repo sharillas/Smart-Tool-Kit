@@ -1,0 +1,5 @@
+# Smart Tool-Kit só é compilado para Windows (instalador NSIS).
+# O toolchain GNU do rustup não traz o dlltool.exe necessário ao raw-dylib
+# (windows-sys), por isso usa-se o MSVC — o que o GitHub Actions também usa.
+[toolchain]
+channel = "stable-x86_64-pc-windows-msvc"

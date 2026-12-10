@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Smart Tool-Kit",
+  "version": "0.2.2",
+  "identifier": "com.sharillas.smarttoolkit",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Smart Tool-Kit",
+        "width": 1180,
+        "height": 800,
+        "minWidth": 800,
+        "minHeight": 540,
+        "center": true,
+        "decorations": false,
+        "backgroundColor": "#0d0f14"
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "sharillas",
+    "copyright": "© 2026 sharillas",
+    "category": "Utility",
+    "shortDescription": "Smart Tool-Kit — launcher das apps e projetos de sharillas",
+    "longDescription": "Instala, atualiza e abre as apps de sharillas a partir do GitHub e dá acesso a todos os projetos.",
+    "homepage": "https://github.com/sharillas",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["Portuguese", "English"],
+        "displayLanguageSelector": true,
+        "installerIcon": "icons/icon.ico"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "smart-tool-kit",
+  "private": true,
+  "version": "0.2.1",
+  "scripts": {
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

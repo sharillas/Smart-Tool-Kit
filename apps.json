@@ -1,0 +1,379 @@
+{
+  "apps": [
+    {
+      "accent": "#22d3ee",
+      "asset": "^SmartCGPro-.*-setup\\.exe$",
+      "category": {
+        "en": "Broadcast graphics",
+        "pt": "Grafismo de broadcast"
+      },
+      "description": {
+        "en": "Graphics client for live productions with CasparCG, OBS, vMix and similar software. Build templates, manage the rundown and play out with one click.",
+        "pt": "Cliente de grafismo para produções ao vivo com CasparCG, OBS, vMix e software semelhante. Cria templates, gere o alinhamento e põe no ar com um clique."
+      },
+      "detect": {
+        "altNames": [
+          "SmartCGPro"
+        ],
+        "displayName": "Smart CG Pro"
+      },
+      "exe": "SmartCGPro.exe",
+      "icon": "https://raw.githubusercontent.com/sharillas/Smart-CG-Pro/main/studio/resources/logo.png",
+      "id": "smart-cg-pro",
+      "name": "SMART",
+      "nameAccent": "CG PRO",
+      "repo": "sharillas/Smart-CG-Pro",
+      "silentArgs": [
+        "/S"
+      ],
+      "tagline": {
+        "en": "Control and play out text graphics and templates in live productions.",
+        "pt": "Controla e põe no ar grafismos de texto e templates em produções ao vivo."
+      },
+      "uninstallArgs": [
+        "/S"
+      ]
+    },
+    {
+      "accent": "#fbbf24",
+      "asset": "^Smart-Timer-Pro-Setup-.*\\.exe$",
+      "category": {
+        "en": "Stage timer for live events",
+        "pt": "Timer de palco para eventos"
+      },
+      "description": {
+        "en": "Professional stage timer for live events: countdown/count-up, second timer, agenda, messaging and external sync with Resolume, Pixera and WATCHOUT. Includes a Bitfocus Companion module. Windows + macOS.",
+        "pt": "Timer profissional de palco para eventos ao vivo: contagem regressiva/crescente, segundo timer, agenda, mensagens e sincronização externa com Resolume, Pixera e WATCHOUT. Inclui módulo para o Bitfocus Companion. Windows + macOS."
+      },
+      "detect": {
+        "displayName": "Smart Timer Pro"
+      },
+      "exe": "Smart Timer Pro.exe",
+      "icon": "https://raw.githubusercontent.com/sharillas/Smart-Timer-Pro/master/assets/icon.png",
+      "id": "smart-timer-pro",
+      "name": "SMART",
+      "nameAccent": "TIMER PRO",
+      "repo": "sharillas/Smart-Timer-Pro",
+      "silentArgs": [
+        "/S"
+      ],
+      "tagline": {
+        "en": "Countdown, second timer, agenda and messaging, synced with your show.",
+        "pt": "Contagem regressiva, segundo timer, agenda e mensagens, sincronizado com o teu show."
+      },
+      "uninstallArgs": [
+        "/S"
+      ]
+    },
+    {
+      "accent": "#8b5cf6",
+      "asset": "^Smart\\.Sim\\.Tool\\.Setup\\..*\\.exe$",
+      "category": {
+        "en": "3D projection and LED simulation",
+        "pt": "Simulação 3D de projeção e LED"
+      },
+      "description": {
+        "en": "3D simulator for projection and LED walls: plan screens, projectors and LED walls in 3D for events, with realistic measurements and placement.",
+        "pt": "Simulador 3D de projeção e paredes LED: planeia ecrãs, projetores e paredes LED em 3D para eventos, com medidas e posicionamento realistas."
+      },
+      "detect": {
+        "displayName": "Smart Sim Tool"
+      },
+      "exe": "Smart Sim Tool.exe",
+      "icon": "https://raw.githubusercontent.com/sharillas/Smart-Sim-Tool/master/build/icon.png",
+      "id": "smart-sim-tool",
+      "name": "SMART",
+      "nameAccent": "SIM TOOL",
+      "repo": "sharillas/Smart-Sim-Tool",
+      "silentArgs": [
+        "/S"
+      ],
+      "tagline": {
+        "en": "Simulate projection and LED walls in 3D before you get on site.",
+        "pt": "Simula a projeção e as paredes LED em 3D antes de chegar ao terreno."
+      },
+      "uninstallArgs": [
+        "/S"
+      ]
+    },
+    {
+      "accent": "#34d399",
+      "asset": "^Smart-Player-Setup-.*\\.exe$",
+      "category": {
+        "en": "Video playout for live events",
+        "pt": "Playout de vídeo para eventos"
+      },
+      "description": {
+        "en": "Powerful playout software for live events: video rundown with preview, cue-by-cue firing and a stable fullscreen output.",
+        "pt": "Software de playout poderoso para eventos ao vivo: alinhamento de vídeos com preview, disparo cue a cue e saída estável em ecrã inteiro."
+      },
+      "detect": {
+        "altNames": [
+          "SmartPlayer",
+          "Smart Player Playout"
+        ],
+        "displayName": "Smart Player"
+      },
+      "exe": "SmartPlayer.exe",
+      "exeSearch": [
+        "%ProgramFiles%\\Smart Player Playout",
+        "%ProgramFiles%\\SmartPlayer Playout",
+        "%ProgramFiles%\\Smart Player",
+        "%LOCALAPPDATA%\\Programs\\Smart Player Playout",
+        "%LOCALAPPDATA%\\Programs\\SmartPlayer Playout",
+        "%LOCALAPPDATA%\\Programs\\Smart Player"
+      ],
+      "icon": "https://raw.githubusercontent.com/sharillas/Smart-Player/main/assets/logo/smartplayer-logo.png",
+      "id": "smart-player",
+      "name": "SMART",
+      "nameAccent": "PLAYER",
+      "repo": "sharillas/Smart-Player",
+      "silentArgs": [
+        "/S"
+      ],
+      "tagline": {
+        "en": "A video playlist ready for air, without the output ever dropping.",
+        "pt": "Playlist de vídeos pronta para o ar, sem o ecrã cair."
+      },
+      "uninstallArgs": [
+        "/S"
+      ]
+    },
+    {
+      "accent": "#f472b6",
+      "asset": "^Smart-Led-Calc_.*_x64-setup\\.exe$",
+      "category": {
+        "en": "LED panel calculator",
+        "pt": "Calculadora de painéis LED"
+      },
+      "description": {
+        "en": "SmartChoice LED Calculator: LED panel calculator for events — cabinet count, resolution, weight and power for your screen.",
+        "pt": "SmartChoice LED Calculator: calculadora de painéis LED para eventos — número de cabinets, resolução, peso e consumos para o teu ecrã."
+      },
+      "detect": {
+        "altNames": [
+          "Smart-Led-Calc",
+          "SmartChoice LED Calculator"
+        ],
+        "displayName": "Smart Led Calc"
+      },
+      "exe": "Smart-Led-Calc.exe",
+      "icon": "https://raw.githubusercontent.com/sharillas/Smart-Led-Calc/main/src-tauri/icons/icon.png",
+      "id": "smart-led-calc",
+      "name": "SMART",
+      "nameAccent": "LED CALC",
+      "repo": "sharillas/Smart-Led-Calc",
+      "silentArgs": [
+        "/S"
+      ],
+      "tagline": {
+        "en": "Calculate panels, resolution and weight of your LED wall in an instant.",
+        "pt": "Calcula painéis, resolução e peso da tua parede LED num instante."
+      },
+      "uninstallArgs": [
+        "/S"
+      ]
+    },
+    {
+      "accent": "#fb923c",
+      "asset": "^SmartPlayCue-Setup-.*\\.exe$",
+      "category": {
+        "en": "Video playout for the stage",
+        "pt": "Playout de vídeo para palco"
+      },
+      "description": {
+        "en": "Video playout software for live stage events: cue rundown, preview and program, and a stable show output.",
+        "pt": "Software de playout de vídeo para eventos de palco ao vivo: alinhamento de cues, preview e programa, e saída estável para o espetáculo."
+      },
+      "detect": {
+        "altNames": [
+          "Smart Cue",
+          "SmartPlayCue",
+          "Smart Play Cue",
+          "StagePlayout"
+        ],
+        "displayName": "SmartCue"
+      },
+      "icon": "https://raw.githubusercontent.com/sharillas/Smart-Cue/main/src/StagePlayout.App/Assets/logo.png",
+      "id": "smart-cue",
+      "name": "SMART",
+      "nameAccent": "CUE",
+      "repo": "sharillas/Smart-Cue",
+      "silentArgs": [
+        "/VERYSILENT",
+        "/SUPPRESSMSGBOXES",
+        "/NORESTART",
+        "/CLOSEAPPLICATIONS"
+      ],
+      "tagline": {
+        "en": "Video cue-by-cue for stage shows, with full control.",
+        "pt": "Cue a cue de vídeo para espetáculos de palco, com controlo total."
+      },
+      "uninstallArgs": [
+        "/VERYSILENT",
+        "/SUPPRESSMSGBOXES",
+        "/NORESTART"
+      ]
+    },
+    {
+      "accent": "#c084fc",
+      "asset": "^Smart\\.Jingle\\.Setup\\..*\\.exe$",
+      "category": {
+        "en": "Jingle player",
+        "pt": "Player de jingles"
+      },
+      "description": {
+        "en": "Audio Jingle Player for broadcast and live events: an organised jingle bank, instant firing and a dedicated audio output.",
+        "pt": "Audio Jingle Player para broadcast e eventos ao vivo: banco de jingles organizado, disparo imediato e saída de áudio dedicada."
+      },
+      "detect": {
+        "displayName": "Smart Jingle"
+      },
+      "exe": "Smart Jingle.exe",
+      "icon": "https://raw.githubusercontent.com/sharillas/Smart-Jingle/master/assets/icon.png",
+      "id": "smart-jingle",
+      "name": "SMART",
+      "nameAccent": "JINGLE",
+      "repo": "sharillas/Smart-Jingle",
+      "silentArgs": [
+        "/S"
+      ],
+      "tagline": {
+        "en": "Jingles and audio effects one click away, for broadcast and events.",
+        "pt": "Jingles e efeitos de áudio ao alcance de um clique, para broadcast e eventos."
+      },
+      "uninstallArgs": [
+        "/S"
+      ]
+    },
+    {
+      "id": "smart-encoder",
+      "name": "SMART",
+      "nameAccent": "ENCODER",
+      "accent": "#f59e0b",
+      "icon": "https://raw.githubusercontent.com/sharillas/Smart-Encoder/main/assets/app_icon.png",
+      "repo": "sharillas/Smart-Encoder",
+      "category": {
+        "pt": "Transcoder de vídeo para media servers",
+        "en": "Video transcoder for media servers"
+      },
+      "tagline": {
+        "pt": "Converte vídeos para os codecs dos teus media servers, nativo e rápido.",
+        "en": "Converts videos to your media servers’ codecs, native and fast."
+      },
+      "description": {
+        "pt": "Transcoder nativo para Windows (C++/Qt) para codecs de media server: arrasta os vídeos, escolhe o codec e converte.",
+        "en": "Native Windows transcoder (C++/Qt) for media server codecs: drop your videos, pick the codec and convert."
+      },
+      "asset": "^SmartEncoder-Setup-.*\\.exe$",
+      "silentArgs": [
+        "/S"
+      ],
+      "detect": {
+        "displayName": "Smart Encoder",
+        "altNames": [
+          "SmartEncoder"
+        ]
+      },
+      "exe": "SmartEncoder.exe",
+      "uninstallArgs": [
+        "/S"
+      ]
+    }
+  ],
+  "author": "sharillas",
+  "github": {
+    "_nota": "O separador GITHUB lê todos os repositórios de github.user pela API e permite fixar/ocultar cada um. Os fixados aparecem nos separadores APLICAÇÕES (meus) e FORKS. Só o administrador vê este separador.",
+    "listAll": true,
+    "user": "sharillas"
+  },
+  "launcher": {
+    "asset": "^Smart-Tool-Kit-Setup.*\\.exe$",
+    "repo": "sharillas/Smart-Tool-Kit",
+    "silentArgs": [
+      "/S"
+    ]
+  },
+  "projects": [
+    {
+      "accent": "#4ade80",
+      "category": {
+        "pt": "Otimização de media servers Windows",
+        "en": "Windows media server hardening"
+      },
+      "description": {
+        "pt": "Otimização, hardening e blindagem de SO Windows para media servers de playout em eventos ao vivo: desativa o desnecessário e prepara a máquina para correr o teu show.",
+        "en": "Optimisation, hardening and lockdown of Windows for live-event playout media servers: disables what is not needed and prepares the machine to run your show."
+      },
+      "icon": "icons/resolume-server.svg",
+      "id": "resolume-server-clean-install",
+      "name": "STUDIO",
+      "nameAccent": " MASTER CONTROL",
+      "repo": "sharillas/Studio-Master-Control-Suite",
+      "tagline": {
+        "pt": "Windows otimizado, endurecido e blindado para media servers de playout.",
+        "en": "An optimised, hardened and locked-down Windows for playout media servers."
+      }
+    },
+    {
+      "accent": "#38bdf8",
+      "category": {
+        "en": "Cardserver proxy",
+        "pt": "Cardserver proxy"
+      },
+      "description": {
+        "pt": "CSP CardServerProxy em Java — proxy de cardservers.",
+        "en": "CSP CardServerProxy in Java — a cardserver proxy."
+      },
+      "icon": "icons/cs.svg",
+      "id": "cs",
+      "name": "CSP",
+      "nameAccent": " CardServerProxy",
+      "repo": "sharillas/CSP-CardServerProxy_Java",
+      "tagline": {
+        "pt": "CardProxy Server (Java).",
+        "en": "CardProxy Server (Java)."
+      }
+    },
+    {
+      "accent": "#fb7185",
+      "category": {
+        "en": "Distribution files",
+        "pt": "Ficheiros de distribuição"
+      },
+      "description": {
+        "en": "The distribution files for Audio Drama.",
+        "pt": "Os ficheiros de distribuição do Audio Drama."
+      },
+      "icon": "icons/audiodrama.svg",
+      "id": "audiodrama-installer",
+      "name": "Audio",
+      "nameAccent": "Drama",
+      "repo": "sharillas/audiodramainstaller",
+      "tagline": {
+        "en": "The distribution files for Audio Drama.",
+        "pt": "Ficheiros de distribuição do Audio Drama."
+      }
+    }
+  ],
+  "schema": 2,
+  "supporters": {
+    "_nota": "Lista de apoiantes. Remover esta secção se não a usares.",
+    "list": []
+  },
+  "overrides": {
+    "smart-cg-pro": {
+      "name": "SMART",
+      "nameAccent": "CG PRO",
+      "description": "Cliente de grafismo para produções ao vivo com CasparCG, OBS, vMix e software semelhante. Cria templates, gere o alinhamento e põe no ar com um clique.",
+      "shotsRemove": [
+        "https://raw.githubusercontent.com/sharillas/Smart-CG-Pro/main/studio/resources/logo.png"
+      ]
+    },
+    "smart-sim-tool": {
+      "name": "SMART",
+      "nameAccent": "SIM TOOL",
+      "description": "Simulador 3D de projeção e paredes LED: planeia ecrãs, projetores e paredes LED em 3D para eventos, com medidas e posicionamento realistas."
+    }
+  }
+}

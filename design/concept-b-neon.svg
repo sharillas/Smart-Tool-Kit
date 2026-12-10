@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0d0b"/>
+      <stop offset="1" stop-color="#070807"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#3ddc84" stroke-opacity="0.07" stroke-width="2"/>
+    </pattern>
+    <filter id="neon" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#grid)"/>
+  <rect x="17" y="17" width="478" height="478" rx="111" fill="none" stroke="#3ddc84" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- hexágono neon -->
+  <polygon points="256,96 392,174 392,338 256,416 120,338 120,174"
+           fill="none" stroke="#3ddc84" stroke-width="26" filter="url(#neon)" opacity="0.55"/>
+  <polygon points="256,96 392,174 392,338 256,416 120,338 120,174"
+           fill="none" stroke="#3ddc84" stroke-width="15" stroke-linejoin="round"/>
+
+  <!-- raio -->
+  <path d="M 288 152 L 184 290 L 248 290 L 232 372 L 342 238 L 276 238 Z"
+        fill="#3ddc84" filter="url(#neon)" opacity="0.6"/>
+  <path d="M 288 152 L 184 290 L 248 290 L 232 372 L 342 238 L 276 238 Z"
+        fill="#c9ffe3"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#10131a"/>
+      <stop offset="1" stop-color="#0a0c10"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.35" cy="0.25" r="0.75">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#glow)"/>
+  <rect x="17" y="17" width="478" height="478" rx="111" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>
+
+  <rect x="133" y="133" width="110" height="110" rx="26" fill="url(#tile)"/>
+  <rect x="269" y="133" width="110" height="110" rx="26" fill="url(#tile)"/>
+  <rect x="133" y="269" width="110" height="110" rx="26" fill="url(#tile)"/>
+  <rect x="269" y="269" width="110" height="110" rx="26" fill="url(#tile)"/>
+
+  <!-- chip -->
+  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" fill="none">
+    <rect x="156" y="156" width="64" height="64" rx="10" stroke-width="8"/>
+    <path d="M 170 142 V 156 M 188 142 V 156 M 206 142 V 156"/>
+    <path d="M 170 220 V 234 M 188 220 V 234 M 206 220 V 234"/>
+    <path d="M 128 170 H 142 M 128 188 H 142 M 128 206 H 142"/>
+    <path d="M 234 170 H 248 M 234 188 H 248 M 234 206 H 248"/>
+  </g>
+  <circle cx="188" cy="188" r="10" fill="#ffffff"/>
+
+  <!-- sinal / wi-fi -->
+  <circle cx="324" cy="222" r="11" fill="#ffffff"/>
+  <path d="M 298 222 A 26 26 0 0 1 350 222" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 270 222 A 54 54 0 0 1 378 222" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- power -->
+  <g fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round">
+    <path d="M 188 300 V 348"/>
+    <path d="M 220.9 305 A 38 38 0 1 1 220.9 343"/>
+  </g>
+
+  <!-- porca (hardware) -->
+  <polygon points="324,282 360.4,303 360.4,345 324,366 287.6,345 287.6,303"
+           fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="324" cy="324" r="14" fill="#ffffff"/>
+</svg>

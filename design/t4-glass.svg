@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#10131a"/>
+      <stop offset="1" stop-color="#0a0c10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.35" cy="0.25" r="0.75">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#glow)"/>
+  <rect x="17" y="17" width="478" height="478" rx="111" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>
+
+  <!-- tiles glass: fill branco 5% + borda subtil -->
+  <g fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2.5">
+    <rect x="133" y="133" width="110" height="110" rx="26"/>
+    <rect x="269" y="133" width="110" height="110" rx="26"/>
+    <rect x="133" y="269" width="110" height="110" rx="26"/>
+    <rect x="269" y="269" width="110" height="110" rx="26"/>
+  </g>
+
+  <polygon points="166,152 216,188 166,224" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="324" cy="188" r="37" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <path d="M 324 188 L 324 162 M 324 188 L 341 199" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#ffffff">
+    <rect x="151" y="322" width="9" height="24" rx="4.5"/>
+    <rect x="164" y="302" width="9" height="44" rx="4.5"/>
+    <rect x="177" y="288" width="9" height="58" rx="4.5"/>
+    <rect x="190" y="314" width="9" height="32" rx="4.5"/>
+    <rect x="203" y="298" width="9" height="48" rx="4.5"/>
+    <rect x="216" y="326" width="9" height="20" rx="4.5"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="300" cy="300" r="10.5"/>
+    <circle cx="324" cy="300" r="10.5"/>
+    <circle cx="348" cy="300" r="10.5"/>
+    <circle cx="300" cy="324" r="10.5"/>
+    <circle cx="324" cy="324" r="10.5"/>
+    <circle cx="348" cy="324" r="10.5"/>
+    <circle cx="300" cy="348" r="10.5"/>
+    <circle cx="324" cy="348" r="10.5"/>
+    <circle cx="348" cy="348" r="10.5"/>
+  </g>
+</svg>
