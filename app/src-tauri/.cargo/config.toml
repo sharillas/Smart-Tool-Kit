@@ -1,0 +1,6 @@
+# Temporarios do build no H: — o C: pode ficar sem espaco e o link.exe
+# falha a escrever em C:\TMP (disk full -> LNK1108). force=true sobrepoe
+# o TMP/TEMP herdado do ambiente.
+[env]
+TMP = { value = "H:\\TMP", force = true }
+TEMP = { value = "H:\\TMP", force = true }

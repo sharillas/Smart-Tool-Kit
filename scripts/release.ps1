@@ -26,6 +26,11 @@ $PSNativeCommandUseErrorActionPreference = $false
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
 
+# Temporarios no H: — o C: pode ficar sem espaco e o link.exe falha
+# a escrever em C:\TMP (disk full -> LNK1108).
+New-Item -ItemType Directory -Force 'H:\TMP' | Out-Null
+$env:TMP = 'H:\TMP'; $env:TEMP = 'H:\TMP'
+
 Write-Host "=== Versão" -ForegroundColor Cyan
 $v = (Get-Content app/src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
 $cargo = (Select-String -Path app/src-tauri/Cargo.toml -Pattern '^version = "(.+)"' | Select-Object -First 1).Matches[0].Groups[1].Value
