@@ -26,6 +26,19 @@ $PSNativeCommandUseErrorActionPreference = $false
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
 
+# Ambiente do MSVC: o toolchain portatil esta em H:\Tools\msvc e o rustc nao o
+# deteta sozinho. Se o link.exe nao estiver ja no PATH, carrega o setup.
+if (-not (Get-Command link.exe -ErrorAction SilentlyContinue)) {
+  $vcSetup = 'H:\Tools\msvc\setup_x64.bat'
+  if (Test-Path $vcSetup) {
+    cmd /c "`"$vcSetup`" >nul 2>&1 && set" | ForEach-Object {
+      if ($_ -match '^([^=]+)=(.*)$') { Set-Item -Path ('Env:' + $matches[1]) -Value $matches[2] }
+    }
+  } else {
+    Write-Host "Aviso: MSVC nao encontrado ($vcSetup). Compila a partir de um shell com o MSVC no ambiente." -ForegroundColor Yellow
+  }
+}
+
 # Temporarios no H: — o C: pode ficar sem espaco e o link.exe falha
 # a escrever em C:\TMP (disk full -> LNK1108).
 New-Item -ItemType Directory -Force 'H:\TMP' | Out-Null
