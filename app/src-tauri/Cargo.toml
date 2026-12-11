@@ -24,6 +24,10 @@ tokio = { version = "1", features = ["fs", "io-util", "time", "sync"] }
 regex = "1"
 base64 = "0.22"
 
+[lints.rust]
+# O Hub nao inclui a feature `admin` (vive no repo privado Smart-Tool-Kit-Admin);
+# declaramos o cfg para o compilador nao avisar nos gates cfg(feature="admin").
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("admin"))'] }
 
 [profile.release]
 codegen-units = 1
